@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body { 
+  @apply bg-gray-50 text-gray-900 font-sans; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-bold tracking-tight text-deep-forest;
+}
+
+.btn {
+  @apply px-4 py-3 rounded-lg bg-deep-forest text-white text-base font-medium active:scale-95 transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5;
+}
+
+.btn-secondary {
+  @apply px-4 py-3 rounded-lg border-2 border-electric-aqua text-deep-forest text-base font-medium active:scale-95 transition-all duration-200 hover:bg-electric-aqua/10;
+}
+
+.card {
+  @apply rounded-xl border border-gray-200 p-4 shadow-sm bg-white transition-all duration-200 hover:shadow-md hover:-translate-y-1;
+}
+
+.input-field {
+  @apply w-full rounded-lg border border-gray-300 p-3 text-base focus:border-electric-aqua focus:ring-2 focus:ring-electric-aqua/20 outline-none transition-all;
+}
+
+.fade-in-up {
+  @apply animate-fade-in-up;
+}

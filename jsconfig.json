@@ -1,0 +1,9 @@
+// This JSON configuration is setting up paths for module resolution in a TypeScript project.
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["*"]
+    }
+  }
+}
